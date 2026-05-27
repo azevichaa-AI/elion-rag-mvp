@@ -1,0 +1,21 @@
+services:
+  api:
+    build: ./backend
+    container_name: elion-rag-api
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/storage:/app/storage
+      - ./data:/data:ro
+    restart: unless-stopped
+
+  # Production-ready next step: enable Qdrant when dense vectors are added.
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: elion-qdrant
+    ports:
+      - "6333:6333"
+    volumes:
+      - ./qdrant_storage:/qdrant/storage
+    profiles: ["qdrant"]

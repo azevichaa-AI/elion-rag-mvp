@@ -1,0 +1,42 @@
+sources:
+  - id: olymp_school
+    title: Олимпиадные школы
+    base_url: https://school.biomed-mipt.ru/olymp_school
+    sitemap_url: https://school.biomed-mipt.ru/sitemap.xml
+    source_group: summer_school
+    enabled: true
+
+  - id: bio_olymp
+    title: Олимпиада Физтех по биологии
+    base_url: https://bio-olymp.mipt.ru/
+    sitemap_url: https://bio-olymp.mipt.ru/sitemap.xml
+    source_group: biology_olymp
+    enabled: true
+
+  - id: chem_olymp
+    title: Олимпиада Физтех по химии
+    base_url: https://chem-olymp.mipt.ru/
+    sitemap_url: https://chem-olymp.mipt.ru/sitemap.xml
+    source_group: chemistry_olymp
+    enabled: true
+
+  - id: school_projects
+    title: Проекты ФБМФ для школьников
+    base_url: https://school.biomed-mipt.ru
+    sitemap_url: https://school.biomed-mipt.ru/sitemap.xml
+    source_group: summer_school
+    enabled: true
+
+  - id: biomed_bachelor
+    title: Бакалавриат ФБМФ
+    base_url: https://biomed-mipt.ru/bakalavriat
+    sitemap_url: https://biomed-mipt.ru/sitemap.xml
+    source_group: admission
+    enabled: true
+
+  - id: pk_bachelor
+    title: Правила приема МФТИ бакалавриат
+    base_url: https://pk.mipt.ru/bachelor/
+    sitemap_url: https://pk.mipt.ru/sitemap.xml
+    source_group: admission
+    enabled: true

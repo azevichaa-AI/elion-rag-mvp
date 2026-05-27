@@ -1,0 +1,19 @@
+{
+  "public_folder": "https://disk.yandex.ru/d/uv7_Ej_LpLQl5Q",
+  "files": [
+    {"title": "Договор ЛОШ химия 2026.pdf", "intent_name": "summer_school", "size": "381 KB"},
+    {"title": "Договор ЛОШ_биология 2026.docx.pdf", "intent_name": "summer_school", "size": "381 KB"},
+    {"title": "Договор ЛОШ_проектная школа 2026.docx.pdf", "intent_name": "summer_school", "size": "382 KB"},
+    {"title": "Засчитываемые олимпиады при поступлении.pdf", "intent_name": "admission", "size": "259 KB"},
+    {"title": "Заявление_на_предоставление_справки_о_стоимости (для вычета).docx", "intent_name": "tax_deduction", "size": "14 KB"},
+    {"title": "Направления подготовки и количество мест при поступлении на бакалавриат.pdf", "intent_name": "admission", "size": "115 KB"},
+    {"title": "Положение о проведении Олимпиады Физтех по биологии.pdf", "intent_name": "biology_olymp", "size": "268 KB"},
+    {"title": "Положение о проведении Олимпиады Физтех по химии.pdf", "intent_name": "chemistry_olymp", "size": "324 KB"},
+    {"title": "Правила приема 2026.pdf", "intent_name": "admission", "size": "264 KB"},
+    {"title": "Программа Летней проектной школы по биоинженерии.pdf", "intent_name": "summer_school", "size": "2.8 MB"},
+    {"title": "Программа Летней проектной школы по биоинформатики.pdf", "intent_name": "summer_school", "size": "3.1 MB"},
+    {"title": "Программа Летней проектной школы по физической химии.pdf", "intent_name": "summer_school", "size": "1.5 MB"},
+    {"title": "Регламент проведения Олимпиады Физтех по биологии.pdf", "intent_name": "biology_olymp", "size": "272 KB"},
+    {"title": "Регламент проведения Олимпиады Физтех по химии.pdf", "intent_name": "chemistry_olymp", "size": "244 KB"}
+  ]
+}

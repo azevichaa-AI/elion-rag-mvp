@@ -1,0 +1,12 @@
+.env
+.venv/
+backend/.venv/
+admin_streamlit/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+backend/storage/*.db
+backend/storage/elion.db
+.pytest_cache/
+.DS_Store
